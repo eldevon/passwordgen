@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Maker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Password Maker</h1>
+
+    <div class="controls">
+      <label>
+        Length: <span id="length-value">12</span>
+        <input type="range" id="length" min="6" max="99" value="12" />
+      </label>
+
+      <div class="toggles">
+        <label><input type="checkbox" id="upper" checked /> Uppercase</label>
+        <label><input type="checkbox" id="lower" checked /> Lowercase</label>
+        <label><input type="checkbox" id="number" checked /> Numbers</label>
+        <label><input type="checkbox" id="special" /> Special Characters</label>
+      </div>
+
+      <button id="generate">Generate Password</button>
+    </div>
+
+    <div class="output">
+      <input type="text" id="password" readonly />
+      <button id="copy">Copy to Clipboard</button>
+    </div>
+
+    <div class="strength">
+      Strength: <span id="strength-indicator">Medium</span>
+    </div>
+
+    <div id="error" class="error"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
